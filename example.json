@@ -1,0 +1,43 @@
+{
+  "audience": "Small-space bicycle owners",
+  "market": "US",
+  "candidates": [
+    {
+      "concept": "Wall rack",
+      "phrase": "apartment bike rack",
+      "market": "US",
+      "volume": 90,
+      "source": "synthetic-us-a",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "concept": "Wall rack",
+      "phrase": "Apartment bike rack",
+      "market": "US",
+      "volume": 90,
+      "source": "synthetic-us-a",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "concept": "Wall rack",
+      "phrase": "wall rack fitting",
+      "market": "US",
+      "volume": 0,
+      "source": "synthetic-us-a",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "concept": "Floor rack",
+      "phrase": "no drill bike rack",
+      "market": "CA",
+      "volume": 200,
+      "source": "synthetic-ca-a",
+      "observed_on": "2026-12-03"
+    },
+    {
+      "concept": "Floor rack",
+      "phrase": "apartment floor rack",
+      "market": "US"
+    }
+  ]
+}
