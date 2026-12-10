@@ -1,42 +1,42 @@
 {
-  "audience": "Small-space bicycle owners",
+  "audience": "Drivers in snow-belt suburbs",
   "market": "US",
   "candidates": [
     {
-      "concept": "Wall rack",
-      "phrase": "apartment bike rack",
+      "concept": "Tire storage",
+      "phrase": "seasonal tire storage",
       "market": "US",
       "volume": 90,
       "source": "synthetic-us-a",
       "observed_on": "2026-12-03"
     },
     {
-      "concept": "Wall rack",
-      "phrase": "Apartment bike rack",
+      "concept": "Tire storage",
+      "phrase": "Seasonal tire storage",
       "market": "US",
       "volume": 90,
       "source": "synthetic-us-a",
       "observed_on": "2026-12-03"
     },
     {
-      "concept": "Wall rack",
-      "phrase": "wall rack fitting",
+      "concept": "Tire storage",
+      "phrase": "tire storage rack fee",
       "market": "US",
       "volume": 0,
       "source": "synthetic-us-a",
       "observed_on": "2026-12-03"
     },
     {
-      "concept": "Floor rack",
-      "phrase": "no drill bike rack",
+      "concept": "Brake inspection",
+      "phrase": "free brake inspection",
       "market": "CA",
       "volume": 200,
       "source": "synthetic-ca-a",
       "observed_on": "2026-12-03"
     },
     {
-      "concept": "Floor rack",
-      "phrase": "apartment floor rack",
+      "concept": "Brake inspection",
+      "phrase": "brake squeal check",
       "market": "US"
     }
   ]
